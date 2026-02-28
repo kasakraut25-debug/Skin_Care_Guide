@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skin Care Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="hero reveal">
+      <p class="tag">Daily Skincare</p>
+      <h1>Skin Care Guide</h1>
+      <p class="lead">
+        Simple answer: clean skin, kam breakouts, aur healthy glow. Neeche quick guide se apni routine set karo.
+      </p>
+      <img
+        class="hero-image"
+        src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1400&q=80"
+        alt="Pink skincare products"
+      >
+      <div class="hero-stats">
+        <article>
+          <h3>2x</h3>
+          <p>din me wash<br>ideal hai</p>
+        </article>
+        <article>
+          <h3>30s</h3>
+          <p>gentle massage<br>best result</p>
+        </article>
+        <article>
+          <h3>0</h3>
+          <p>harsh soap<br>avoid karo</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>Skincare Looks</h2>
+      <div class="look-grid">
+        <article class="look-card">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=80" alt="Skincare cleansing routine">
+        </article>
+        <article class="look-card">
+          <img src="https://images.unsplash.com/photo-1629196914168-5f5c4bfc8470?auto=format&fit=crop&w=1000&q=80" alt="Face wash foam in hands">
+        </article>
+        <article class="look-card">
+          <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=1000&q=80" alt="Pink skincare product set">
+        </article>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>Problem Solution Center</h2>
+      <p>Jo issue hai, wo select karo. Niche direct solution mil jayega.</p>
+      <div class="choice-row" id="problem-buttons">
+        <button class="chip active" data-problem="acne">Pimples/Acne</button>
+        <button class="chip" data-problem="dryness">Dryness</button>
+        <button class="chip" data-problem="dullness">Dull Skin</button>
+        <button class="chip" data-problem="sensitivity">Sensitivity</button>
+        <button class="chip" data-problem="blackheads">Blackheads</button>
+        <button class="chip" data-problem="tan">Tan/Pollution</button>
+      </div>
+      <div class="solution-box">
+        <h3 id="problem-title"></h3>
+        <ul id="problem-steps"></ul>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>Skin Care ke fayde</h2>
+      <div class="benefit-grid">
+        <article class="benefit-card">
+          <h3>Deep Clean</h3>
+          <p>Dust, sweat aur pollution remove karta hai jo pores block karte hain.</p>
+          <img src="https://images.unsplash.com/photo-1556228724-4b2d51d5b2e3?auto=format&fit=crop&w=900&q=80" alt="Face wash gel texture">
+        </article>
+        <article class="benefit-card">
+          <h3>Acne Control</h3>
+          <p>Extra oil ko balance karke pimples aur blackheads ka risk kam karta hai.</p>
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80" alt="Skincare routine for acne control">
+        </article>
+        <article class="benefit-card">
+          <h3>Fresh Feel</h3>
+          <p>Skin chipchipi nahi lagti, din bhar clean aur comfortable feel hota hai.</p>
+          <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=900&q=80" alt="Fresh skincare product arrangement">
+        </article>
+        <article class="benefit-card">
+          <h3>Better Absorption</h3>
+          <p>Clean skin par moisturizer ya sunscreen zyada effectively kaam karta hai.</p>
+          <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=80" alt="Applying moisturizer after cleansing">
+        </article>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>Skin Type Advisor</h2>
+      <p>Apna skin type select karo aur recommended face wash type dekho.</p>
+      <div class="choice-row" id="skin-type-buttons">
+        <button class="chip active" data-type="oily">Oily</button>
+        <button class="chip" data-type="dry">Dry</button>
+        <button class="chip" data-type="combination">Combination</button>
+        <button class="chip" data-type="sensitive">Sensitive</button>
+      </div>
+      <div id="skin-tip" class="tip-box"></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>Routine Checker</h2>
+      <p>Din me kitni baar face wash karte ho?</p>
+      <div class="choice-row" id="routine-buttons">
+        <button class="chip" data-count="0">0</button>
+        <button class="chip" data-count="1">1</button>
+        <button class="chip active" data-count="2">2</button>
+        <button class="chip" data-count="3">3+</button>
+      </div>
+      <p id="routine-result" class="result"></p>
+    </section>
+
+    <section class="panel reveal">
+      <h2>Myth vs Fact</h2>
+      <div class="myth-grid">
+        <button class="myth-card" data-fact="Zyada wash se skin clean nahi, dry aur irritated ho sakti hai.">
+          <span>Myth:</span> Jitna zyada wash, utni healthy skin
+        </button>
+        <button class="myth-card" data-fact="Har skin ko alag cleanser chahiye. Ingredients skin type ke hisaab se choose karo.">
+          <span>Myth:</span> Ek hi face wash sab par same kaam karta hai
+        </button>
+      </div>
+      <p id="fact-output" class="result">Card par tap karke fact dekho.</p>
+    </section>
+
+    <section class="panel reveal">
+      <h2>Complete Daily Formula</h2>
+      <div class="benefit-grid">
+        <article class="benefit-card">
+          <h3>Morning</h3>
+          <p>Gentle face wash + light moisturizer + sunscreen SPF 30+.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>After Workout</h3>
+          <p>Sweat ke baad plain water rinse ya mild cleanser use karo.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Night</h3>
+          <p>Face wash + treatment serum + moisturizer. Makeup ho to double cleanse.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Weekly</h3>
+          <p>1-2 baar exfoliation (gentle), daily scrub bilkul nahi.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
